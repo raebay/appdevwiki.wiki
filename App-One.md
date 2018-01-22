@@ -1,6 +1,6 @@
 ==Description==
 <br>
-Welcome to my first app! I used [https://cordova.apache.org/ Apache Cordova] to create an app with a button. When you click the button, an alert pops up, and there is a button to dismiss the alert. 
+Welcome to my first app! I used Apache Cordova to create an app with a button. When you click the button, an alert pops up, and there is a button to dismiss the alert. 
 
 ==Demonstration==
 <br>
